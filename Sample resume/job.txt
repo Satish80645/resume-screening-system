@@ -1,0 +1,2 @@
+Python developer with 2+ years of experience. Bachelor's degree required.
+Skills: Python, Django, SQL, REST API, javascript, Git, Docker, Google cloud.

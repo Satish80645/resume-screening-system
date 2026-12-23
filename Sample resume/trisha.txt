@@ -1,0 +1,5 @@
+Experience
+Web Developer, Jun 2024 - Present
+Created responsive websites using HTML, CSS, JavaScript and React. Used Git for version control.
+Education
+BCA, 2021 - 2024

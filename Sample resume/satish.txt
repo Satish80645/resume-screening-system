@@ -1,0 +1,5 @@
+Experience
+Software Engineer, Jan 2022 - Present
+Built REST APIs in Python and Django with PostgreSQL and SQL and Google cloud. Used Git and Docker daily.
+Education
+B.Tech in Computer Science, 2017 - 2021
